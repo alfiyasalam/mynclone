@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TASA+Orbiter:wght@400..800&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans", sans-serif;
+}
+h1,h2,h3,h4,h5,h6,p,ul{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+.nav-item{
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+}
+.nav-item1{
+    text-transform: capitalize;
+    font-size: 14px;
+    font-weight: 600;
+}
+.box{
+    border: 2px solid brown;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 5px;
+}
+.img1{
+    margin-top: 10px;
+}
+.banner1 span{
+    font-weight: 700;
+    font-size: 25px;
+}
+.banner1 h5{
+    font-size: 22px;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+.banner1 h6{
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+.banner1 h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: brown;
+    margin-top: 30px;
+}
+.bannerimg{
+    width: 210px;
+    height: 210px;
+    padding: 5px;
+}
+.slider-image{
+    position: relative;
+}
+.slider-text{
+    position: relative;
+    bottom: 60px;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+}
+.slider-text h5{
+    /* position: relative; */
+    bottom: 60px;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+}
+.search-form input[type="search"]{
+    padding-left: 41px;
+    position: relative;
+
+}
+.search-form {
+    width: 100%;
+}
+.search-form i {
+    position: relative;
+    z-index: 9;
+    left: 28px;
+    top: 8px;
+}
+.menu-right li{
+    text-align: center;
+    line-height: 11px;
+    margin-left: 12px;
+}
+.banner2 h1{
+    text-align: center;
+    text-transform: uppercase;
+}
+.card{
+    margin-top: 50px;
+}
